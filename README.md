@@ -1,4 +1,5 @@
 # AES File Encryptor
+---
 Universidad de Los Andes  
 Ciberseguridad (ISIS 3311)  
 Autor: Juan David Daza Caro
@@ -38,6 +39,11 @@ El programa muestra un menu con 3 opciones:
 |**2**|Descifrar un archivo|
 |**3**|Salir|
 
+- La opcion **1** le pide al usuario la password que quiere destinar para el cifrado y descifrado del archivo. Luego la ruta del archivo que desea cifrar, por ultimo el programa retorna el archivo cifrado con la extension .enc y el mismo nombre de la ruta.
+
+- La opcion **2** le pide al usuario de la ruta del archivo .enc a descifrar, luego la clave de descifrado y retorna el archivo en el formato original con la informacion legible. 
+
+- La opcion **3** finaliza el programa.
 
 ## Estructura del archivo cifrado (.enc)
 
